@@ -1,0 +1,36 @@
+{"case_id":"Q01","split":"calibration","kind":"direct","expected_id":"py04","question":"NumPy 中 stack 和 concatenate 会不会增加新的轴？"}
+{"case_id":"Q02","split":"calibration","kind":"direct","expected_id":"ml07","question":"混淆矩阵的非对角线通常表示什么？"}
+{"case_id":"Q03","split":"calibration","kind":"paraphrase","expected_id":"sig05","question":"截取的波形刚好不是整数周期，怎么算频谱可以让旁瓣没那么大？"}
+{"case_id":"Q04","split":"calibration","kind":"paraphrase","expected_id":"api07","question":"我怎么能把客户端给出的报错和服务端日志中的同一次调用对上？"}
+{"case_id":"Q05","split":"calibration","kind":"direct","expected_id":"rag08","question":"文档分块时为什么可以有一点重叠？"}
+{"case_id":"Q06","split":"calibration","kind":"paraphrase","expected_id":"ml10","question":"上一个批次的求导累积会干扰这轮更新，下一次前向前该执行哪个操作？"}
+{"case_id":"Q07","split":"calibration","kind":"unanswerable","expected_id":null,"question":"大西洋底部最深海沟的具体深度是多少？"}
+{"case_id":"Q08","split":"calibration","kind":"unanswerable","expected_id":null,"question":"物联网传感器 Modbus RTU 的 CRC-16 初值和多项式分别是什么？"}
+{"case_id":"Q09","split":"calibration","kind":"unanswerable","expected_id":null,"question":"糖尿病患者的胰岛素起始剂量如何制定？"}
+{"case_id":"Q10","split":"calibration","kind":"unanswerable","expected_id":null,"question":"PostgreSQL 的物化视图存储分页大小是多少字节？"}
+{"case_id":"Q11","split":"calibration","kind":"unanswerable","expected_id":null,"question":"给一份把飞行器上三个机械衔接件装配到一起的工时清单。"}
+{"case_id":"Q12","split":"calibration","kind":"unanswerable","expected_id":null,"question":"黄山到桂林的直线距离是多少公里？"}
+{"case_id":"Q13","split":"evaluation","kind":"direct","expected_id":"py02","question":"用 with open 打开文件时，代码抛出异常也会关闭文件吗？"}
+{"case_id":"Q14","split":"evaluation","kind":"direct","expected_id":"py05","question":"如何用 Pandas groupby 对每组计算均值？"}
+{"case_id":"Q15","split":"evaluation","kind":"direct","expected_id":"ml06","question":"宏平均 F1 如何汇总不同类别的 F1？"}
+{"case_id":"Q16","split":"evaluation","kind":"direct","expected_id":"ml08","question":"PyTorch CrossEntropyLoss 期望输入 logits 还是概率？"}
+{"case_id":"Q17","split":"evaluation","kind":"direct","expected_id":"sig01","question":"FordA 的官方开发集和测试集分别多少条？"}
+{"case_id":"Q18","split":"evaluation","kind":"direct","expected_id":"sig09","question":"把信噪比写成分贝时公式是什么？"}
+{"case_id":"Q19","split":"evaluation","kind":"direct","expected_id":"api02","question":"FastAPI 通过 Pydantic 校验请求体失败通常返回什么状态码？"}
+{"case_id":"Q20","split":"evaluation","kind":"direct","expected_id":"rag05","question":"Hits@K 这个检索指标具体怎么算？"}
+{"case_id":"Q21","split":"evaluation","kind":"paraphrase","expected_id":"py01","question":"读不存在的映射键时想拿到兜底值，也不希望增加新键，可以调用哪个方法？"}
+{"case_id":"Q22","split":"evaluation","kind":"paraphrase","expected_id":"ml09","question":"训练跑了很多轮但留出的数据不再进步，该怎样决定何时终止训练、恢复哪一轮？"}
+{"case_id":"Q23","split":"evaluation","kind":"paraphrase","expected_id":"ml04","question":"想用周边几个样本的标签来给新样本投票，如何避免某个测量量纲支配距离？"}
+{"case_id":"Q24","split":"evaluation","kind":"paraphrase","expected_id":"sig03","question":"我只关心一段数据的符号经常在正负之间切换，有什么比例可以统计？"}
+{"case_id":"Q25","split":"evaluation","kind":"paraphrase","expected_id":"sig10","question":"从同一条记录切出的相邻片段容易互相泄题，拆分数据时怎样处理？"}
+{"case_id":"Q26","split":"evaluation","kind":"paraphrase","expected_id":"api03","question":"模型迟迟不给响应导致这个请求长时间不退出，有什么做法和合适状态码？"}
+{"case_id":"Q27","split":"evaluation","kind":"paraphrase","expected_id":"rag03","question":"已经把两个向量单位化了，计算距离时直接求内积可得到哪种相似度？"}
+{"case_id":"Q28","split":"evaluation","kind":"paraphrase","expected_id":"rag07","question":"知识库平时基本不变，如何避免每来一道题又重新编码所有文档？"}
+{"case_id":"Q29","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"太阳系里泰坦属于哪一颗行星？"}
+{"case_id":"Q30","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"高铁车票目前允许提前多少天退票免收手续费？"}
+{"case_id":"Q31","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"犬用抗狂犬病疫苗通常建议使用多少毫升？"}
+{"case_id":"Q32","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"C++ std::unordered_map 的最大装载因子默认是多少？"}
+{"case_id":"Q33","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"FastAPI 中每个 Uvicorn worker 默认的最大并发连接数是多少？"}
+{"case_id":"Q34","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"FordA 发动机传感器的采样率准确是多少赫兹？"}
+{"case_id":"Q35","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"PyTorch 里的 AdaFactor 优化器默认二阶矩初始值是多少？"}
+{"case_id":"Q36","split":"evaluation","kind":"unanswerable","expected_id":null,"question":"BGE 模型训练时采用了具体什么学习率和批量大小？"}
