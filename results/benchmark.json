@@ -1,0 +1,1073 @@
+{
+  "model": "BAAI/bge-small-zh-v1.5",
+  "revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "document_count": 50,
+  "dimensions": 512,
+  "top_k": 3,
+  "with_query_instruction": {
+    "threshold": 0.5646969974040985,
+    "calibration_balanced_accuracy": 1.0,
+    "metrics": {
+      "answerable": {
+        "total": 16,
+        "mrr_at_3": 0.9270833333333334,
+        "recall_at_3": 1.0,
+        "top1_hit_raw": 14,
+        "top3_hit_raw": 16,
+        "top1_hit_with_gate": 14,
+        "rejected": 1
+      },
+      "direct": {
+        "total": 8,
+        "mrr_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "top1_hit_raw": 8,
+        "top3_hit_raw": 8,
+        "top1_hit_with_gate": 8,
+        "rejected": 0
+      },
+      "paraphrase": {
+        "total": 8,
+        "mrr_at_3": 0.8541666666666666,
+        "recall_at_3": 1.0,
+        "top1_hit_raw": 6,
+        "top3_hit_raw": 8,
+        "top1_hit_with_gate": 6,
+        "rejected": 1
+      },
+      "unanswerable": {
+        "total": 8,
+        "rejected": 7
+      }
+    },
+    "calibration_cases": [
+      {
+        "case_id": "Q01",
+        "split": "calibration",
+        "kind": "direct",
+        "expected_id": "py04",
+        "question": "NumPy 中 stack 和 concatenate 会不会增加新的轴？",
+        "first_score": 0.658078670501709,
+        "top_ids": [
+          "py04",
+          "py03",
+          "ml10"
+        ]
+      },
+      {
+        "case_id": "Q02",
+        "split": "calibration",
+        "kind": "direct",
+        "expected_id": "ml07",
+        "question": "混淆矩阵的非对角线通常表示什么？",
+        "first_score": 0.7095379829406738,
+        "top_ids": [
+          "ml07",
+          "sig03",
+          "py07"
+        ]
+      },
+      {
+        "case_id": "Q03",
+        "split": "calibration",
+        "kind": "paraphrase",
+        "expected_id": "sig05",
+        "question": "截取的波形刚好不是整数周期，怎么算频谱可以让旁瓣没那么大？",
+        "first_score": 0.5923797488212585,
+        "top_ids": [
+          "sig04",
+          "sig05",
+          "sig03"
+        ]
+      },
+      {
+        "case_id": "Q04",
+        "split": "calibration",
+        "kind": "paraphrase",
+        "expected_id": "api07",
+        "question": "我怎么能把客户端给出的报错和服务端日志中的同一次调用对上？",
+        "first_score": 0.676958441734314,
+        "top_ids": [
+          "api07",
+          "api09",
+          "api04"
+        ]
+      },
+      {
+        "case_id": "Q05",
+        "split": "calibration",
+        "kind": "direct",
+        "expected_id": "rag08",
+        "question": "文档分块时为什么可以有一点重叠？",
+        "first_score": 0.7015492916107178,
+        "top_ids": [
+          "rag08",
+          "rag07",
+          "sig10"
+        ]
+      },
+      {
+        "case_id": "Q06",
+        "split": "calibration",
+        "kind": "paraphrase",
+        "expected_id": "ml10",
+        "question": "上一个批次的求导累积会干扰这轮更新，下一次前向前该执行哪个操作？",
+        "first_score": 0.5797760486602783,
+        "top_ids": [
+          "ml09",
+          "ml10",
+          "rag07"
+        ]
+      },
+      {
+        "case_id": "Q07",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "大西洋底部最深海沟的具体深度是多少？",
+        "first_score": 0.35140565037727356,
+        "top_ids": [
+          "ml10",
+          "sig02",
+          "sig10"
+        ]
+      },
+      {
+        "case_id": "Q08",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "物联网传感器 Modbus RTU 的 CRC-16 初值和多项式分别是什么？",
+        "first_score": 0.5084735751152039,
+        "top_ids": [
+          "sig04",
+          "sig03",
+          "api09"
+        ]
+      },
+      {
+        "case_id": "Q09",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "糖尿病患者的胰岛素起始剂量如何制定？",
+        "first_score": 0.42860814929008484,
+        "top_ids": [
+          "rag09",
+          "api10",
+          "rag07"
+        ]
+      },
+      {
+        "case_id": "Q10",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "PostgreSQL 的物化视图存储分页大小是多少字节？",
+        "first_score": 0.5496179461479187,
+        "top_ids": [
+          "rag08",
+          "py05",
+          "rag01"
+        ]
+      },
+      {
+        "case_id": "Q11",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "给一份把飞行器上三个机械衔接件装配到一起的工时清单。",
+        "first_score": 0.42771387100219727,
+        "top_ids": [
+          "api04",
+          "py04",
+          "api10"
+        ]
+      },
+      {
+        "case_id": "Q12",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "黄山到桂林的直线距离是多少公里？",
+        "first_score": 0.34661734104156494,
+        "top_ids": [
+          "rag01",
+          "sig05",
+          "sig02"
+        ]
+      }
+    ],
+    "evaluation_cases": [
+      {
+        "case_id": "Q13",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "py02",
+        "question": "用 with open 打开文件时，代码抛出异常也会关闭文件吗？",
+        "first_score": 0.7331290245056152,
+        "top_ids": [
+          "py02",
+          "py01",
+          "api05"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q14",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "py05",
+        "question": "如何用 Pandas groupby 对每组计算均值？",
+        "first_score": 0.7528061866760254,
+        "top_ids": [
+          "py05",
+          "rag05",
+          "py06"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q15",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "ml06",
+        "question": "宏平均 F1 如何汇总不同类别的 F1？",
+        "first_score": 0.7976043224334717,
+        "top_ids": [
+          "ml06",
+          "ml02",
+          "sig01"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q16",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "ml08",
+        "question": "PyTorch CrossEntropyLoss 期望输入 logits 还是概率？",
+        "first_score": 0.6340847015380859,
+        "top_ids": [
+          "ml08",
+          "rag05",
+          "rag02"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q17",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "sig01",
+        "question": "FordA 的官方开发集和测试集分别多少条？",
+        "first_score": 0.6875014901161194,
+        "top_ids": [
+          "sig01",
+          "ml01",
+          "api09"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q18",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "sig09",
+        "question": "把信噪比写成分贝时公式是什么？",
+        "first_score": 0.6606271266937256,
+        "top_ids": [
+          "sig09",
+          "sig03",
+          "sig10"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q19",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "api02",
+        "question": "FastAPI 通过 Pydantic 校验请求体失败通常返回什么状态码？",
+        "first_score": 0.7288572192192078,
+        "top_ids": [
+          "api02",
+          "api01",
+          "api09"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q20",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "rag05",
+        "question": "Hits@K 这个检索指标具体怎么算？",
+        "first_score": 0.6735173463821411,
+        "top_ids": [
+          "rag05",
+          "ml02",
+          "ml04"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q21",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "py01",
+        "question": "读不存在的映射键时想拿到兜底值，也不希望增加新键，可以调用哪个方法？",
+        "first_score": 0.5639855861663818,
+        "top_ids": [
+          "rag02",
+          "py01",
+          "rag07"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q22",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "ml09",
+        "question": "训练跑了很多轮但留出的数据不再进步，该怎样决定何时终止训练、恢复哪一轮？",
+        "first_score": 0.6873472332954407,
+        "top_ids": [
+          "ml09",
+          "ml10",
+          "ml02"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q23",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "ml04",
+        "question": "想用周边几个样本的标签来给新样本投票，如何避免某个测量量纲支配距离？",
+        "first_score": 0.613970160484314,
+        "top_ids": [
+          "ml04",
+          "sig10",
+          "rag08"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q24",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "sig03",
+        "question": "我只关心一段数据的符号经常在正负之间切换，有什么比例可以统计？",
+        "first_score": 0.6300987005233765,
+        "top_ids": [
+          "sig03",
+          "sig04",
+          "rag05"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q25",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "sig10",
+        "question": "从同一条记录切出的相邻片段容易互相泄题，拆分数据时怎样处理？",
+        "first_score": 0.6668116450309753,
+        "top_ids": [
+          "sig10",
+          "rag08",
+          "rag01"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q26",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "api03",
+        "question": "模型迟迟不给响应导致这个请求长时间不退出，有什么做法和合适状态码？",
+        "first_score": 0.6461926698684692,
+        "top_ids": [
+          "api04",
+          "api10",
+          "api03"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q27",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "rag03",
+        "question": "已经把两个向量单位化了，计算距离时直接求内积可得到哪种相似度？",
+        "first_score": 0.6810447573661804,
+        "top_ids": [
+          "rag03",
+          "sig06",
+          "sig03"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q28",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "rag07",
+        "question": "知识库平时基本不变，如何避免每来一道题又重新编码所有文档？",
+        "first_score": 0.5869452953338623,
+        "top_ids": [
+          "rag07",
+          "rag04",
+          "rag06"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q29",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "太阳系里泰坦属于哪一颗行星？",
+        "first_score": 0.3257538676261902,
+        "top_ids": [
+          "py07",
+          "sig05",
+          "sig02"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q30",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "高铁车票目前允许提前多少天退票免收手续费？",
+        "first_score": 0.4364701211452484,
+        "top_ids": [
+          "ml09",
+          "sig05",
+          "api03"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q31",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "犬用抗狂犬病疫苗通常建议使用多少毫升？",
+        "first_score": 0.4433945119380951,
+        "top_ids": [
+          "ml09",
+          "ml02",
+          "rag10"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q32",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "C++ std::unordered_map 的最大装载因子默认是多少？",
+        "first_score": 0.4818529188632965,
+        "top_ids": [
+          "rag02",
+          "py01",
+          "rag05"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q33",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "FastAPI 中每个 Uvicorn worker 默认的最大并发连接数是多少？",
+        "first_score": 0.4901946783065796,
+        "top_ids": [
+          "api02",
+          "api09",
+          "sig01"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q34",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "FordA 发动机传感器的采样率准确是多少赫兹？",
+        "first_score": 0.607413649559021,
+        "top_ids": [
+          "sig01",
+          "sig04",
+          "sig03"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q35",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "PyTorch 里的 AdaFactor 优化器默认二阶矩初始值是多少？",
+        "first_score": 0.526705265045166,
+        "top_ids": [
+          "ml10",
+          "py01",
+          "sig04"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q36",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "BGE 模型训练时采用了具体什么学习率和批量大小？",
+        "first_score": 0.5365546941757202,
+        "top_ids": [
+          "ml01",
+          "ml10",
+          "ml03"
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  "without_query_instruction": {
+    "threshold": 0.5744494795799255,
+    "calibration_balanced_accuracy": 1.0,
+    "metrics": {
+      "answerable": {
+        "total": 16,
+        "mrr_at_3": 0.96875,
+        "recall_at_3": 1.0,
+        "top1_hit_raw": 15,
+        "top3_hit_raw": 16,
+        "top1_hit_with_gate": 14,
+        "rejected": 1
+      },
+      "direct": {
+        "total": 8,
+        "mrr_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "top1_hit_raw": 8,
+        "top3_hit_raw": 8,
+        "top1_hit_with_gate": 8,
+        "rejected": 0
+      },
+      "paraphrase": {
+        "total": 8,
+        "mrr_at_3": 0.9375,
+        "recall_at_3": 1.0,
+        "top1_hit_raw": 7,
+        "top3_hit_raw": 8,
+        "top1_hit_with_gate": 6,
+        "rejected": 1
+      },
+      "unanswerable": {
+        "total": 8,
+        "rejected": 7
+      }
+    },
+    "calibration_cases": [
+      {
+        "case_id": "Q01",
+        "split": "calibration",
+        "kind": "direct",
+        "expected_id": "py04",
+        "question": "NumPy 中 stack 和 concatenate 会不会增加新的轴？",
+        "first_score": 0.7094677686691284,
+        "top_ids": [
+          "py04",
+          "py03",
+          "ml10"
+        ]
+      },
+      {
+        "case_id": "Q02",
+        "split": "calibration",
+        "kind": "direct",
+        "expected_id": "ml07",
+        "question": "混淆矩阵的非对角线通常表示什么？",
+        "first_score": 0.7518552541732788,
+        "top_ids": [
+          "ml07",
+          "sig03",
+          "py07"
+        ]
+      },
+      {
+        "case_id": "Q03",
+        "split": "calibration",
+        "kind": "paraphrase",
+        "expected_id": "sig05",
+        "question": "截取的波形刚好不是整数周期，怎么算频谱可以让旁瓣没那么大？",
+        "first_score": 0.6140168905258179,
+        "top_ids": [
+          "sig04",
+          "sig05",
+          "sig06"
+        ]
+      },
+      {
+        "case_id": "Q04",
+        "split": "calibration",
+        "kind": "paraphrase",
+        "expected_id": "api07",
+        "question": "我怎么能把客户端给出的报错和服务端日志中的同一次调用对上？",
+        "first_score": 0.7223565578460693,
+        "top_ids": [
+          "api07",
+          "api03",
+          "api04"
+        ]
+      },
+      {
+        "case_id": "Q05",
+        "split": "calibration",
+        "kind": "direct",
+        "expected_id": "rag08",
+        "question": "文档分块时为什么可以有一点重叠？",
+        "first_score": 0.7123991250991821,
+        "top_ids": [
+          "rag08",
+          "rag07",
+          "sig10"
+        ]
+      },
+      {
+        "case_id": "Q06",
+        "split": "calibration",
+        "kind": "paraphrase",
+        "expected_id": "ml10",
+        "question": "上一个批次的求导累积会干扰这轮更新，下一次前向前该执行哪个操作？",
+        "first_score": 0.5947374105453491,
+        "top_ids": [
+          "ml09",
+          "ml10",
+          "rag07"
+        ]
+      },
+      {
+        "case_id": "Q07",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "大西洋底部最深海沟的具体深度是多少？",
+        "first_score": 0.3740342855453491,
+        "top_ids": [
+          "sig02",
+          "ml10",
+          "sig10"
+        ]
+      },
+      {
+        "case_id": "Q08",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "物联网传感器 Modbus RTU 的 CRC-16 初值和多项式分别是什么？",
+        "first_score": 0.5439903736114502,
+        "top_ids": [
+          "sig04",
+          "sig03",
+          "api09"
+        ]
+      },
+      {
+        "case_id": "Q09",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "糖尿病患者的胰岛素起始剂量如何制定？",
+        "first_score": 0.45478248596191406,
+        "top_ids": [
+          "rag09",
+          "rag07",
+          "api10"
+        ]
+      },
+      {
+        "case_id": "Q10",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "PostgreSQL 的物化视图存储分页大小是多少字节？",
+        "first_score": 0.554161548614502,
+        "top_ids": [
+          "rag08",
+          "py05",
+          "rag02"
+        ]
+      },
+      {
+        "case_id": "Q11",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "给一份把飞行器上三个机械衔接件装配到一起的工时清单。",
+        "first_score": 0.477968692779541,
+        "top_ids": [
+          "api07",
+          "py04",
+          "api04"
+        ]
+      },
+      {
+        "case_id": "Q12",
+        "split": "calibration",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "黄山到桂林的直线距离是多少公里？",
+        "first_score": 0.36343562602996826,
+        "top_ids": [
+          "sig02",
+          "sig04",
+          "sig05"
+        ]
+      }
+    ],
+    "evaluation_cases": [
+      {
+        "case_id": "Q13",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "py02",
+        "question": "用 with open 打开文件时，代码抛出异常也会关闭文件吗？",
+        "first_score": 0.770854115486145,
+        "top_ids": [
+          "py02",
+          "py01",
+          "api05"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q14",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "py05",
+        "question": "如何用 Pandas groupby 对每组计算均值？",
+        "first_score": 0.7986136078834534,
+        "top_ids": [
+          "py05",
+          "rag05",
+          "ml06"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q15",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "ml06",
+        "question": "宏平均 F1 如何汇总不同类别的 F1？",
+        "first_score": 0.8425244092941284,
+        "top_ids": [
+          "ml06",
+          "ml02",
+          "sig08"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q16",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "ml08",
+        "question": "PyTorch CrossEntropyLoss 期望输入 logits 还是概率？",
+        "first_score": 0.676996111869812,
+        "top_ids": [
+          "ml08",
+          "rag07",
+          "rag02"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q17",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "sig01",
+        "question": "FordA 的官方开发集和测试集分别多少条？",
+        "first_score": 0.719902515411377,
+        "top_ids": [
+          "sig01",
+          "ml01",
+          "api09"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q18",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "sig09",
+        "question": "把信噪比写成分贝时公式是什么？",
+        "first_score": 0.7072585821151733,
+        "top_ids": [
+          "sig09",
+          "sig03",
+          "sig10"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q19",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "api02",
+        "question": "FastAPI 通过 Pydantic 校验请求体失败通常返回什么状态码？",
+        "first_score": 0.7451620697975159,
+        "top_ids": [
+          "api02",
+          "api01",
+          "api09"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q20",
+        "split": "evaluation",
+        "kind": "direct",
+        "expected_id": "rag05",
+        "question": "Hits@K 这个检索指标具体怎么算？",
+        "first_score": 0.6937522888183594,
+        "top_ids": [
+          "rag05",
+          "ml02",
+          "rag04"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q21",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "py01",
+        "question": "读不存在的映射键时想拿到兜底值，也不希望增加新键，可以调用哪个方法？",
+        "first_score": 0.5420779585838318,
+        "top_ids": [
+          "py01",
+          "rag07",
+          "rag02"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q22",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "ml09",
+        "question": "训练跑了很多轮但留出的数据不再进步，该怎样决定何时终止训练、恢复哪一轮？",
+        "first_score": 0.7198703289031982,
+        "top_ids": [
+          "ml09",
+          "ml10",
+          "ml02"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q23",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "ml04",
+        "question": "想用周边几个样本的标签来给新样本投票，如何避免某个测量量纲支配距离？",
+        "first_score": 0.6367928981781006,
+        "top_ids": [
+          "ml04",
+          "sig10",
+          "rag05"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q24",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "sig03",
+        "question": "我只关心一段数据的符号经常在正负之间切换，有什么比例可以统计？",
+        "first_score": 0.6503492593765259,
+        "top_ids": [
+          "sig03",
+          "sig04",
+          "rag05"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q25",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "sig10",
+        "question": "从同一条记录切出的相邻片段容易互相泄题，拆分数据时怎样处理？",
+        "first_score": 0.6772357225418091,
+        "top_ids": [
+          "sig10",
+          "rag08",
+          "rag04"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q26",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "api03",
+        "question": "模型迟迟不给响应导致这个请求长时间不退出，有什么做法和合适状态码？",
+        "first_score": 0.6716911792755127,
+        "top_ids": [
+          "api04",
+          "api03",
+          "api10"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q27",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "rag03",
+        "question": "已经把两个向量单位化了，计算距离时直接求内积可得到哪种相似度？",
+        "first_score": 0.7075688242912292,
+        "top_ids": [
+          "rag03",
+          "sig06",
+          "sig03"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q28",
+        "split": "evaluation",
+        "kind": "paraphrase",
+        "expected_id": "rag07",
+        "question": "知识库平时基本不变，如何避免每来一道题又重新编码所有文档？",
+        "first_score": 0.6013321876525879,
+        "top_ids": [
+          "rag07",
+          "rag04",
+          "rag06"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q29",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "太阳系里泰坦属于哪一颗行星？",
+        "first_score": 0.3269757628440857,
+        "top_ids": [
+          "sig02",
+          "ml06",
+          "sig05"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q30",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "高铁车票目前允许提前多少天退票免收手续费？",
+        "first_score": 0.45236462354660034,
+        "top_ids": [
+          "ml09",
+          "api03",
+          "sig05"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q31",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "犬用抗狂犬病疫苗通常建议使用多少毫升？",
+        "first_score": 0.44408875703811646,
+        "top_ids": [
+          "ml09",
+          "ml02",
+          "rag10"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q32",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "C++ std::unordered_map 的最大装载因子默认是多少？",
+        "first_score": 0.5132021903991699,
+        "top_ids": [
+          "py01",
+          "rag05",
+          "rag02"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q33",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "FastAPI 中每个 Uvicorn worker 默认的最大并发连接数是多少？",
+        "first_score": 0.5104071497917175,
+        "top_ids": [
+          "api02",
+          "py04",
+          "api01"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q34",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "FordA 发动机传感器的采样率准确是多少赫兹？",
+        "first_score": 0.6420165300369263,
+        "top_ids": [
+          "sig01",
+          "sig04",
+          "sig03"
+        ],
+        "accepted": true
+      },
+      {
+        "case_id": "Q35",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "PyTorch 里的 AdaFactor 优化器默认二阶矩初始值是多少？",
+        "first_score": 0.5501284599304199,
+        "top_ids": [
+          "ml10",
+          "sig04",
+          "py01"
+        ],
+        "accepted": false
+      },
+      {
+        "case_id": "Q36",
+        "split": "evaluation",
+        "kind": "unanswerable",
+        "expected_id": null,
+        "question": "BGE 模型训练时采用了具体什么学习率和批量大小？",
+        "first_score": 0.5547723770141602,
+        "top_ids": [
+          "ml01",
+          "ml10",
+          "ml02"
+        ],
+        "accepted": false
+      }
+    ]
+  }
+}
